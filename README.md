@@ -2,7 +2,13 @@
 
 Write in Markdown and publish an editorial PDF with two-column prose, full-width evidence, and an optional illustrated cover. Each report includes its own editable LaTeX and build settings.
 
+**[Read the worked example PDF](examples/outlook-report.pdf)** · [See rendered pages](#rendered-pages)
+
+The example follows a synthetic classifier through threshold selection under a fixed review budget, including the model's operating recommendation and slice diagnostics.
+
 ## Make a report
+
+The source is public for inspection. The [repository license](LICENSE) requires written permission to use, copy, modify, or redistribute it.
 
 Install [Pandoc](https://pandoc.org/installing.html) and [Tectonic](https://tectonic-typesetting.github.io/). With Python 3.12 or newer and uv, install Folio from GitHub.
 
