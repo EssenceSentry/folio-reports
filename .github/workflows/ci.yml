@@ -30,6 +30,10 @@ jobs:
         with:
           python-version: "3.14"
           enable-cache: true
+      - name: Install Pandoc for TeX export tests
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes pandoc
       - run: uv sync --locked
       - name: commit hooks
         run: uv run --no-sync pre-commit run --all-files --show-diff-on-failure
@@ -62,6 +66,10 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
           enable-cache: true
+      - name: Install Pandoc for TeX export tests
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes pandoc
       - run: uv sync --locked --no-group docs
       - run: uv run --no-sync pytest
 
