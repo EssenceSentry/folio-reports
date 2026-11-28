@@ -1,3 +1,5 @@
+![Folio Reports. An illustrated cover and a full-width evidence page from the worked example PDF.](.github/assets/banner.svg)
+
 # Folio Reports
 
 Write in Markdown and publish an editorial PDF with two-column prose, full-width evidence, and an optional illustrated cover. Each report includes its own editable LaTeX and build settings.
